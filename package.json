@@ -35,7 +35,7 @@
     "eslint-plugin-react": "~7.17.0",
     "file-loader": "~5.0.2",
     "html-webpack-plugin": "~4.0.0-beta.11",
-    "lerna": "^3.19.0",
+    "lerna": "^9.0.3",
     "mini-css-extract-plugin": "~0.8.0",
     "postcss-flexbugs-fixes": "~4.1.0",
     "postcss-loader": "~3.0.0",
